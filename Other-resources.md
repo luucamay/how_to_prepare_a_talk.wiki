@@ -19,6 +19,9 @@ Two approaches:
 > * Can you imagine what you can do now that you’ve learned this?
 3. Build a library without revealing which popular library you are building until the end.
 
+Main point:
+ > Remember those moments when you showed something to a work colleague on your computer screen.
+
 ## Tools to create presentations
 [VS Code instead of Keaynote or Powerpoint](https://www.nicoespeon.com/en/2019/11/vscode-as-a-presentation-tool)  by @nicoespeon
 
