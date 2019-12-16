@@ -28,6 +28,6 @@ Main point:
 ## Extra tips
 * Define the goal of your talk: Learn X, Feel X
 * The end is a call to action
-
+* Remember about a how the music youtuber gave tips on how to construct a talk for video
 
 Note: Research about Nitia for how to prepare a talk she did that for droidconf 2018
